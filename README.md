@@ -1,5 +1,6 @@
 # KISS yet powerful gem/set management for curious engineers and Ruby hackers with rbenv
 
+
 _If you are a **curious engineer** or a **Ruby/gem [hacker][hacker]**, you will find gemsets **especially** helpful; project gemsets make it even more convenient._
 
 (_New with v0.4.0: Project gemsets!_ install gems into a sub-folder in your project directory for easy cleanup later! (or easy customization, or testing))
@@ -19,9 +20,11 @@ a.k.a. "How To Ask Questions The Smart Way"
 [*Special Note for RubyMine users*](#special-note-for-rubymine-users)
 
 
+
 ## Call for Help
 
-*Please consider sponsorship!* I have maintained this project for over a decade now without complaint _(I took over in [July 2013](#history))_... but could do with some support at this juncture in my life. [Thank you](https://github.com/sponsors/jf).
+
+*Please consider sponsorship!* [Thank you](https://github.com/sponsors/jf).
 
 
 
